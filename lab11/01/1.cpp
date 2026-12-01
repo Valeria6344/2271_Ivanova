@@ -1,4 +1,5 @@
-int bar(int);
+#include <iostream>
+int bar(int x);
 
 int foo(int x){
     return bar(x);
