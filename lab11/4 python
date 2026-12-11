@@ -1,0 +1,10 @@
+n, m = map(int, input().split())
+a = []
+for x in range(n):
+    s = list(map(int, input().split()))
+    a.append(s)
+for j in range(m):
+    s1 = []
+    for i in range(n):
+        s1.append(a[i][j])
+    print(*s1)
