@@ -1,0 +1,11 @@
+n = int(input())
+heights = list(map(int, input().split()))
+crash = 0
+for i in range(n):
+    if heights[i] >= 270:
+        crash = i + 1
+        break
+if crash == 0:
+    print("No crash")
+else:
+    print("Crash", crash)
