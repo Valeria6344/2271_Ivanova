@@ -1,0 +1,11 @@
+n = int(input())
+a = list(map(int, input().split()))
+path = [1]
+st = 1
+while a[st - 1] != 0:
+    st = a[st - 1]
+    path.append(st)
+x = path[:]
+for i in range(len(path) - 2, -1, -1):
+    x.append(path[i])
+print(*x)
