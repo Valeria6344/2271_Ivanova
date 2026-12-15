@@ -1,0 +1,14 @@
+n = int(input())
+a = list(map(int, input().split()))
+x = []
+maximum = a[0]
+count = 0
+for i in a:
+    if i > maximum:
+        maximum = i
+        count = 1
+    elif i == maximum:
+        count += 1
+    x.append(maximum)
+    x.append(count)
+print(*x)
